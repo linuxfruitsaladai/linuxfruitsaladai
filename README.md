@@ -35,9 +35,28 @@ A Wayland session lock screen for **Omarchy** that steals the animated Bayer-dit
 
 <p align="center">
   <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
-    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/demo-etch-reveal.gif" alt="OMX-LockScreen-LFS animated lock screen" width="760" />
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/demo-etch-reveal.gif" alt="OMX-LockScreen-LFS lock-in reveal and wordmark etch" width="780" />
   </a>
 </p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
+        <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/demo-interactive.gif" alt="Interactive pointer glow, typing ripples, and shockwave" width="100%" />
+      </a>
+      <br />
+      <sub><b>Interactive Glow, Typing Pulses &amp; Shockwaves</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
+        <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/demo-themes.gif" alt="Live Omarchy theme palette synchronization" width="100%" />
+      </a>
+      <br />
+      <sub><b>Live Sync Across 22+ Omarchy Themes</b></sub>
+    </td>
+  </tr>
+</table>
 
 ```sh
 omarchy plugin add https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS.git --enable
