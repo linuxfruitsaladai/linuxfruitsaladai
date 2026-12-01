@@ -1,0 +1,51 @@
+```text
+  _     _                  _____           _ _   ____        _           _
+ | |   (_)_ __  _   ___  _|  ___| __ _   _(_) |_/ ___|  __ _| | __ _  __| |
+ | |   | | '_ \| | | \ \/ / |_ | '__| | | | | __\___ \ / _` | |/ _` |/ _` |
+ | |___| | | | | |_| |>  <|  _|| |  | |_| | | |_ ___) | (_| | | (_| | (_| |
+ |_____|_|_| |_|\__,_/_/\_\_|  |_|   \__,_|_|\__|____/ \__,_|_|\__,_|\__,_|
+                                                         [ HAZK // ARCH LAB ]
+```
+
+### 🥗 Just a fruit salad-er making things combine.
+
+Tossing **Arch Linux**, **Hyprland**, **Quickshell**, **QML shaders**, and **AI agents** into the same bowl until something unnecessarily cool compiles.
+
+---
+
+### 🧪 What's in the Bowl (`cat ~/.config/salad.toml`)
+
+```toml
+[ingredients]
+base      = "Omarchy + Hyprland"
+crunch    = "Quickshell + QML Canvas + 8x8 Bayer dithering"
+dressing  = "Hackerman #82FB9C (zero-calorie GPU footprint)"
+secret    = "AI agents + late-night vibes"
+
+[status]
+diet      = "100% green GitHub squares (digital lettuce)"
+motto     = "If it doesn't animate at 40 FPS on 100 KB of Canvas, chop harder."
+```
+
+---
+
+### 🔐 Featured Mix: [OMX-LockScreen-LFS](https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS)
+
+A Wayland session lock screen for **Omarchy** that steals the animated Bayer-dithered pixel field and etched `OMARCHY` wordmark vibe from [omarchy.org](https://omarchy.org/), runs on a `1px`-per-cell Canvas diet, and plays nice with password, fingerprint, and Omafaze face unlock.
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/demo-etch-reveal.gif" alt="OMX-LockScreen-LFS animated lock screen" width="760" />
+  </a>
+</p>
+
+```sh
+omarchy plugin add https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS.git --enable
+omarchy restart shell
+```
+
+---
+
+<p align="center">
+  <sub>Freshly tossed by <strong>LinuxFruitSalad-HAZK</strong> · Built on Omarchy 🐧🥗</sub>
+</p>
