@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="avatar.png" alt="LinuxFruitSalad-HAZK pixel-art avatar" width="128" />
+</p>
+
 ```text
   _     _                  _____           _ _   ____        _           _
  | |   (_)_ __  _   ___  _|  ___| __ _   _(_) |_/ ___|  __ _| | __ _  __| |
@@ -32,6 +36,12 @@ motto     = "If it doesn't animate at 40 FPS on 100 KB of Canvas, chop harder."
 ### 🔐 Featured Mix: [OMX-LockScreen-LFS](https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS)
 
 A Wayland session lock screen for **Omarchy** that steals the animated Bayer-dithered pixel field and etched `OMARCHY` wordmark vibe from [omarchy.org](https://omarchy.org/), runs on a `1px`-per-cell Canvas diet, and plays nice with password, fingerprint, and Omafaze face unlock.
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/lockscreen-banner.png" alt="OMX-LockScreen-LFS pixel-art banner" width="780" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
