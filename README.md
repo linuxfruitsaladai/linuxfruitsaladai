@@ -112,7 +112,12 @@ The same Bayer-dithered pixel field and etched `OMARCHY` wordmark from `OMX-Lock
 
 ```sh
 omarchy plugin add https://github.com/linuxfruitsaladai/OMX-Lukspage.git --enable
-~/.config/omarchy/plugins/linuxfruitsaladai.omx-lukspage/install.sh
+gh release download v1.0.2 -R linuxfruitsaladai/OMX-Lukspage -D /tmp/omx-lukspage-release
+(cd /tmp/omx-lukspage-release && sha256sum -c omx-lukspage-v1.0.2.tar.gz.sha256)
+sudo install -d -m 0700 /run/omx-lukspage-stage
+sudo tar --no-same-owner -xzf /tmp/omx-lukspage-release/omx-lukspage-v1.0.2.tar.gz -C /run/omx-lukspage-stage
+sudo /run/omx-lukspage-stage/install.sh --trust-sums-sha256 072b18acf8cd16c741f8de87e285387ecf3bc454c3990e5c914557ab755cf35d
+sudo rm -rf /run/omx-lukspage-stage
 ```
 
 ---
