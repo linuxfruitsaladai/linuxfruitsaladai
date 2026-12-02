@@ -112,12 +112,15 @@ The same Bayer-dithered pixel field and etched `OMARCHY` wordmark from `OMX-Lock
 
 ```sh
 omarchy plugin add https://github.com/linuxfruitsaladai/OMX-Lukspage.git --enable
-gh release download v1.0.3 -R linuxfruitsaladai/OMX-Lukspage -p omx-lukspage-v1.0.3.tar.gz -D /tmp/omx-lukspage-release
-printf '%s  %s\n' '7a534fd60a679a2ed02884be13115772c9a5fe671728e9cb23fd5966fab7860e' '/tmp/omx-lukspage-release/omx-lukspage-v1.0.3.tar.gz' | sha256sum -c -
-sudo install -d -m 0700 /run/omx-lukspage-stage
-sudo tar --no-same-owner -xzf /tmp/omx-lukspage-release/omx-lukspage-v1.0.3.tar.gz -C /run/omx-lukspage-stage
-sudo /run/omx-lukspage-stage/install.sh --trust-sums-sha256 072b18acf8cd16c741f8de87e285387ecf3bc454c3990e5c914557ab755cf35d
-sudo rm -rf /run/omx-lukspage-stage
+stage_dl="$(mktemp -d)"
+gh release download v1.0.3 -R linuxfruitsaladai/OMX-Lukspage -p omx-lukspage-v1.0.3.tar.gz -D "$stage_dl"
+stage_root="$(sudo mktemp -d /run/omx-lukspage-stage.XXXXXX)"
+sudo install -m 0600 -o root -g root "$stage_dl/omx-lukspage-v1.0.3.tar.gz" "$stage_root/omx-lukspage-v1.0.3.tar.gz"
+rm -rf "$stage_dl"
+printf '%s  %s\n' '7a534fd60a679a2ed02884be13115772c9a5fe671728e9cb23fd5966fab7860e' "$stage_root/omx-lukspage-v1.0.3.tar.gz" | sudo sha256sum -c -
+sudo tar --no-same-owner -xzf "$stage_root/omx-lukspage-v1.0.3.tar.gz" -C "$stage_root"
+sudo "$stage_root/install.sh" --trust-sums-sha256 072b18acf8cd16c741f8de87e285387ecf3bc454c3990e5c914557ab755cf35d
+sudo rm -rf "$stage_root"
 ```
 
 ---
