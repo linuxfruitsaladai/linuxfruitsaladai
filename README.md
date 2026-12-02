@@ -21,7 +21,7 @@ Tossing **Arch Linux**, **Hyprland**, **Quickshell**, **QML shaders**, and **AI 
 
 ```toml
 [ingredients]
-base      = "Omarchy + Hyprland"
+base      = "Omarchy + Hyprland + Initramfs Sway"
 crunch    = "Quickshell + QML Canvas + 8x8 Bayer dithering"
 dressing  = "Hackerman #82FB9C (zero-calorie GPU footprint)"
 secret    = "AI agents + late-night vibes"
@@ -33,7 +33,7 @@ motto     = "If it doesn't animate at 40 FPS on 100 KB of Canvas, chop harder."
 
 ---
 
-### 🔐 Featured Mix: [OMX-LockScreen-LFS](https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS)
+### 🔐 Featured Mix 1: [OMX-LockScreen-LFS](https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS)
 
 A Wayland session lock screen for **Omarchy** that steals the animated Bayer-dithered pixel field and etched `OMARCHY` wordmark vibe from [omarchy.org](https://omarchy.org/), runs on a `1px`-per-cell Canvas diet, and plays nice with password, fingerprint, and Omafaze face unlock.
 
@@ -71,6 +71,48 @@ A Wayland session lock screen for **Omarchy** that steals the animated Bayer-dit
 ```sh
 omarchy plugin add https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS.git --enable
 omarchy restart shell
+```
+
+---
+
+### 🥾 Featured Mix 2: [OMX-Lukspage](https://github.com/linuxfruitsaladai/OMX-Lukspage)
+
+The same Bayer-dithered pixel field and etched `OMARCHY` wordmark from `OMX-LockScreen-LFS`, ported into the initramfs (`omarchy-splash`) for your **LUKS disk-unlock boot prompt** — running under Sway (`pixman`) + Quickshell (`software` backend) with live ESP theme sync and update-safe `mkinitcpio` overlay hooks.
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-Lukspage">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-Lukspage/main/assets/lukspage-banner.png" alt="OMX-Lukspage pixel-art banner" width="780" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-Lukspage">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-Lukspage/main/assets/demo-etch-reveal.gif" alt="OMX-Lukspage boot-in reveal and wordmark etch" width="780" />
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/linuxfruitsaladai/OMX-Lukspage">
+        <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-Lukspage/main/assets/demo-interactive.gif" alt="Pointer glow, typing ripples, password reveal, progress bar, and wrong-password shockwave" width="100%" />
+      </a>
+      <br />
+      <sub><b>Pointer Glow, Typing Pulses, Reveal &amp; Shockwaves</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/linuxfruitsaladai/OMX-Lukspage">
+        <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-Lukspage/main/assets/demo-themes.gif" alt="Live Omarchy theme palette synchronization from ESP credentials" width="100%" />
+      </a>
+      <br />
+      <sub><b>Live Sync Across 22+ Omarchy Themes</b></sub>
+    </td>
+  </tr>
+</table>
+
+```sh
+omarchy plugin add https://github.com/linuxfruitsaladai/OMX-Lukspage.git --enable
+~/.config/omarchy/plugins/linuxfruitsaladai.omx-lukspage/install.sh
 ```
 
 ---
