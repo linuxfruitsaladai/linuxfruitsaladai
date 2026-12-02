@@ -125,6 +125,47 @@ sudo rm -rf "$stage_root"
 
 ---
 
+### ⚡ Featured Mix 3: [OMX-GitHUD-LFS](https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS)
+
+Your entire Git & GitHub universe in one living, auto-expanding Bayer-dithered Omarchy HUD — unifying GitHub Queues & Inbox, conditional-ETag Actions CI, 14-day Traffic heatmaps, and Local Git + LFS repo management inside `omarchy-shell`.
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-GitHUD-LFS/main/assets/githud-banner.png" alt="OMX-GitHUD-LFS pixel-art banner" width="780" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-GitHUD-LFS/main/assets/demo-overview-heatmap.gif" alt="OMX-GitHUD-LFS Bayer PixelField and animated 53-week heatmap" width="780" />
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS">
+        <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-GitHUD-LFS/main/assets/demo-expand-tabs.gif" alt="Auto-expanding tabs across Actions CI, Traffic, and Local Git" width="100%" />
+      </a>
+      <br />
+      <sub><b>Auto-Expanding Tabs: Actions CI, Traffic &amp; Local Git</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS">
+        <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-GitHUD-LFS/main/assets/demo-themes.gif" alt="Live Omarchy theme palette synchronization" width="100%" />
+      </a>
+      <br />
+      <sub><b>Live Sync Across 22+ Omarchy Themes</b></sub>
+    </td>
+  </tr>
+</table>
+
+```sh
+omarchy plugin add https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS.git --enable
+```
+
+---
+
 <p align="center">
   <sub>Freshly tossed by <strong>LinuxFruitSalad-HAZK</strong> · Built on Omarchy 🐧🥗</sub>
 </p>
