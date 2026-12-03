@@ -5,7 +5,13 @@
 <h1 align="center">LinuxFruitSalad-HAZK</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3200&amp;pause=900&amp;color=82FB9C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+animated+Omarchy+tools;QML+shaders%2C+pixel+art%2C+and+Linux;Freshly+tossed+open-source+projects" alt="Animated text: Building animated Omarchy tools; QML shaders, pixel art, and Linux; Freshly tossed open-source projects" />
+  <img src="assets/profile-arcade.gif" alt="Animated four-scene tour of OMX-Base desktop wallpaper, OMX-LockScreen, OMX-Lukspage encrypted boot splash, and OMX-GitHUD" width="800" />
+  <br />
+  <sub>One PixelField. Four Linux habitats. Please keep your hands inside the terminal.</sub>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=500&amp;color=82FB9C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Small+on+resources%2C+loud+in+pixels;From+desktop+wallpaper+to+encrypted+boot;Quickshell%2C+QML%2C+and+Linux+curiosities;Freshly+tossed+open-source+projects" alt="Animated text: Small on resources, loud in pixels; from desktop wallpaper to encrypted boot; Quickshell, QML, and Linux curiosities; freshly tossed open-source projects" />
 </p>
 
 <p align="center">
@@ -72,11 +78,6 @@ motto     = "If it doesn't animate at 40 FPS on 100 KB of Canvas, chop harder."
 
 A Wayland session lock screen for **Omarchy** that steals the animated Bayer-dithered pixel field and etched `OMARCHY` wordmark vibe from [omarchy.org](https://omarchy.org/), runs on a `1px`-per-cell Canvas diet, and plays nice with password, fingerprint, and Omafaze face unlock.
 
-<p align="center">
-  <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
-    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-LockScreen-LFS/main/assets/lockscreen-banner.png" alt="OMX-LockScreen-LFS pixel-art banner" width="780" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS">
@@ -114,11 +115,6 @@ omarchy restart shell
 
 The same Bayer-dithered pixel field and etched `OMARCHY` wordmark from `OMX-LockScreen-LFS`, ported into the initramfs (`omarchy-splash`) for your **LUKS disk-unlock boot prompt** — running under Sway (`pixman`) + Quickshell (`software` backend) with live ESP theme sync and update-safe `mkinitcpio` overlay hooks.
 
-<p align="center">
-  <a href="https://github.com/linuxfruitsaladai/OMX-Lukspage">
-    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-Lukspage/main/assets/lukspage-banner.png" alt="OMX-Lukspage pixel-art banner" width="780" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/linuxfruitsaladai/OMX-Lukspage">
@@ -164,11 +160,6 @@ sudo rm -rf "$stage_root"
 
 Your entire Git & GitHub universe in one living, auto-expanding Bayer-dithered Omarchy HUD — unifying GitHub Queues & Inbox, conditional-ETag Actions CI, 14-day Traffic heatmaps, and Local Git + LFS repo management inside `omarchy-shell`.
 
-<p align="center">
-  <a href="https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS">
-    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-GitHUD-LFS/main/assets/githud-banner.png" alt="OMX-GitHUD-LFS pixel-art banner" width="780" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS">
