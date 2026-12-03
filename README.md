@@ -1,23 +1,11 @@
-<p align="center">
-  <img src="avatar.png" alt="LinuxFruitSalad-HAZK pixel-art avatar" width="128" />
-</p>
-
-<h1 align="center">LinuxFruitSalad-HAZK</h1>
+<h1 align="center">
+  <img src="assets/profile-intro.gif" alt="Animated LinuxFruitSalad-HAZK profile card: pixel-art avatar on a moving Bayer-dithered field; animated name, small on resources and loud in pixels; builds lively Linux tools for Omarchy, Arch and Hyprland, including QML pixel shaders, lock screens, boot splashes and GitHub HUDs." width="860" />
+</h1>
 
 <p align="center">
-  <img src="assets/profile-arcade.gif" alt="Animated four-scene tour of OMX-Base desktop wallpaper, OMX-LockScreen, OMX-Lukspage encrypted boot splash, and OMX-GitHUD" width="800" />
-  <br />
-  <sub>One PixelField. Four Linux habitats. Please keep your hands inside the terminal.</sub>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=500&amp;color=82FB9C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Small+on+resources%2C+loud+in+pixels;From+desktop+wallpaper+to+encrypted+boot;Quickshell%2C+QML%2C+and+Linux+curiosities;Freshly+tossed+open-source+projects" alt="Animated text: Small on resources, loud in pixels; from desktop wallpaper to encrypted boot; Quickshell, QML, and Linux curiosities; freshly tossed open-source projects" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/linuxfruitsaladai"><img src="https://img.shields.io/badge/GitHub-linuxfruitsaladai-181717?logo=github" alt="GitHub: linuxfruitsaladai" /></a>
-  <a href="https://omarchy.org/"><img src="https://img.shields.io/badge/Omarchy-4.5%20%2F%204.6%2B-82fb9c" alt="Built for Omarchy 4.5 and 4.6+" /></a>
-  <a href="https://github.com/linuxfruitsaladai?tab=repositories"><img src="https://img.shields.io/badge/Projects-open%20source-7aa2f7" alt="Open-source projects" /></a>
+  <a href="https://github.com/linuxfruitsaladai">GitHub profile</a> ·
+  <a href="https://github.com/linuxfruitsaladai?tab=repositories">All projects</a> ·
+  <a href="https://omarchy.org/">Omarchy</a>
 </p>
 
 ## About
