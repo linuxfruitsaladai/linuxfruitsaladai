@@ -2,18 +2,31 @@
   <img src="avatar.png" alt="LinuxFruitSalad-HAZK pixel-art avatar" width="128" />
 </p>
 
-```text
-  _     _                  _____           _ _   ____        _           _
- | |   (_)_ __  _   ___  _|  ___| __ _   _(_) |_/ ___|  __ _| | __ _  __| |
- | |   | | '_ \| | | \ \/ / |_ | '__| | | | | __\___ \ / _` | |/ _` |/ _` |
- | |___| | | | | |_| |>  <|  _|| |  | |_| | | |_ ___) | (_| | | (_| | (_| |
- |_____|_|_| |_|\__,_/_/\_\_|  |_|   \__,_|_|\__|____/ \__,_|_|\__,_|\__,_|
-                                                         [ HAZK // ARCH LAB ]
-```
+<h1 align="center">LinuxFruitSalad-HAZK</h1>
 
-### 🥗 Just a fruit salad-er making things combine.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3200&amp;pause=900&amp;color=82FB9C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+animated+Omarchy+tools;QML+shaders%2C+pixel+art%2C+and+Linux;Freshly+tossed+open-source+projects" alt="Animated text: Building animated Omarchy tools; QML shaders, pixel art, and Linux; Freshly tossed open-source projects" />
+</p>
 
-Tossing **Arch Linux**, **Hyprland**, **Quickshell**, **QML shaders**, and **AI agents** into the same bowl until something unnecessarily cool compiles.
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai"><img src="https://img.shields.io/badge/GitHub-linuxfruitsaladai-181717?logo=github" alt="GitHub: linuxfruitsaladai" /></a>
+  <a href="https://omarchy.org/"><img src="https://img.shields.io/badge/Omarchy-4.5%20%2F%204.6%2B-82fb9c" alt="Built for Omarchy 4.5 and 4.6+" /></a>
+  <a href="https://github.com/linuxfruitsaladai?tab=repositories"><img src="https://img.shields.io/badge/Projects-open%20source-7aa2f7" alt="Open-source projects" /></a>
+</p>
+
+## About
+
+I build tools for **Omarchy, Arch Linux, and Hyprland**—from animated Quickshell interfaces and QML pixel shaders to lock-screen, boot-splash, desktop-theme, and GitHub workflows. I like small rendering budgets, clear system integration, and interfaces that feel alive.
+
+## Stack & style
+
+`Arch Linux` · `Omarchy` · `Hyprland` · `Quickshell` · `Qt Quick / QML` · `JavaScript` · `Python` · `Bayer dithering` · `AI-assisted workflows`
+
+**Visual signature:** pixel fields, etched wordmarks, live theme sync, and responsive animations that sleep when they are not needed.
+
+## Featured work
+
+The demos below are animated GIFs and render directly in GitHub Markdown. Each project links to its repository for source, installation, and full documentation.
 
 ---
 
@@ -163,6 +176,29 @@ Your entire Git & GitHub universe in one living, auto-expanding Bayer-dithered O
 ```sh
 omarchy plugin add https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS.git --enable
 ```
+
+---
+
+### 🎨 Featured Mix 4: [OMX-Base-theme](https://github.com/linuxfruitsaladai/OMX-Base-theme)
+
+A true-black OLED Omarchy theme and background plugin with vivid TokyoLED accents and a lightweight animated PixelField wallpaper. The same project can be installed as a theme or a shell plugin.
+
+<p align="center">
+  <a href="https://github.com/linuxfruitsaladai/OMX-Base-theme">
+    <img src="https://raw.githubusercontent.com/linuxfruitsaladai/OMX-Base-theme/main/assets/demo-pixelfield-desktop.gif" alt="OMX-Base-theme animated PixelField wallpaper, wordmark etch, and ambient orbs" width="780" />
+  </a>
+</p>
+
+```sh
+omarchy plugin add https://github.com/linuxfruitsaladai/OMX-Base-theme.git --enable
+```
+
+---
+
+## Find me
+
+- [GitHub profile](https://github.com/linuxfruitsaladai)
+- [All repositories](https://github.com/linuxfruitsaladai?tab=repositories)
 
 ---
 
