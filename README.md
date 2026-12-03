@@ -16,13 +16,35 @@
 
 ## About
 
-I build tools for **Omarchy, Arch Linux, and Hyprland**—from animated Quickshell interfaces and QML pixel shaders to lock-screen, boot-splash, desktop-theme, and GitHub workflows. I like small rendering budgets, clear system integration, and interfaces that feel alive.
+I’m a Linux tinkerer who likes interfaces that look like they escaped from a tiny arcade cabinet and behave like dependable system software. My playground is **Omarchy, Arch Linux, and Hyprland**: I build Quickshell interfaces, QML pixel shaders, lock screens, boot splashes, desktop themes, and tools that make GitHub feel at home on the desktop.
+
+A recurring character in these projects is the **PixelField**: a living, Bayer-dithered scene that moves from desktop wallpaper to session lock screen to the encrypted boot prompt. It even gets a day job in a Git and GitHub HUD. The fun part is making the same visual idea work in very different places—from a normal desktop to the tiny, early-boot world before Linux has fully arrived.
+
+I care about the unglamorous bits too: small rendering budgets, sleeping when idle, respecting the host system, and making updates boring. The ideal result is a little bit magical on screen and pleasantly uneventful under the hood.
 
 ## Stack & style
 
 `Arch Linux` · `Omarchy` · `Hyprland` · `Quickshell` · `Qt Quick / QML` · `JavaScript` · `Python` · `Bayer dithering` · `AI-assisted workflows`
 
-**Visual signature:** pixel fields, etched wordmarks, live theme sync, and responsive animations that sleep when they are not needed.
+**Visual signature:** pixel fields, etched wordmarks, green-on-black neon, live theme sync, and motion that knows when to take a nap.
+
+## The project map
+
+Think of the repos as one small Linux fruit bowl, with the PixelField wandering between rooms:
+
+| Where the pixels are | Project | What it does |
+| --- | --- | --- |
+| On the desktop | [OMX-Base-theme](https://github.com/linuxfruitsaladai/OMX-Base-theme) | OLED-black Omarchy theme and animated wallpaper |
+| Session locked | [OMX-LockScreen-LFS](https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS) | Animated Wayland lock screen with password, fingerprint, and optional face unlock |
+| Before the login prompt | [OMX-Lukspage](https://github.com/linuxfruitsaladai/OMX-Lukspage) | Pixel-art LUKS unlock screen for the initramfs |
+| Between the commits | [OMX-GitHUD-LFS](https://github.com/linuxfruitsaladai/OMX-GitHUD-LFS) | GitHub queues, CI, traffic, and local Git/LFS in an Omarchy HUD |
+
+## The house recipe
+
+- **Keep the pixels tiny.** Draw low-resolution Canvas grids and scale them cleanly; spend the saved budget on good motion, not a giant rendering loop.
+- **Let motion rest.** Pause when a panel closes, a screen blanks, or reduced motion is requested. The desktop can have its quiet back.
+- **Play nicely with Linux.** Integrate through Omarchy’s plugin surfaces, keep system files stock, and make upgrades less of a jump scare.
+- **Make the details smile.** Etched wordmarks, theme-aware colors, pointer ripples, and the occasional pixel shockwave make the tools feel like they belong to a person.
 
 ## Featured work
 
