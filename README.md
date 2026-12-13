@@ -18,16 +18,22 @@ I care about the unglamorous bits too: small rendering budgets, sleeping when id
 
 ## Stack & style
 
-`Arch Linux` · `Omarchy` · `Hyprland` · `Quickshell` · `Qt Quick / QML` · `JavaScript` · `Python` · `Bayer dithering` · `AI-assisted workflows`
+`Arch Linux` · `Omarchy` · `Hyprland` · `Quickshell` · `Qt Quick / QML` · `JavaScript` · `Python` · `Rust` · `Bayer dithering` · `AI-assisted workflows`
 
 **Visual signature:** pixel fields, etched wordmarks, green-on-black neon, live theme sync, and motion that knows when to take a nap.
 
 ## The project map
 
-Think of the repos as one small Linux fruit bowl, with the PixelField wandering between rooms:
+I gave my wallpaper a few friends. Now the fruit bowl has a search engine, a network monitor and a peach with a driver’s license.
 
 | Where the pixels are | Project | What it does |
 | --- | --- | --- |
+| 🥗 The whole bowl | [OMX-FruitSalad](https://github.com/linuxfruitsaladai/OMX-FruitSalad) | Confluence brings the dock, launchpad and workspace overview together in one Omarchy suite. |
+| 🛼 Where did my window go? | [OMX-PXLdrive-LFS](https://github.com/linuxfruitsaladai/OMX-PXLdrive-LFS) | Glide across a two-axis workspace grid with a springy switcher and a peach on a hoverboard. |
+| 🍑 Things I meant to do | [OMX-RelayNotes-LFS](https://github.com/linuxfruitsaladai/OMX-RelayNotes-LFS) | Pull Obsidian projects, pending tasks and Markdown sticky notes onto one board. |
+| 🍍 Who ate the bandwidth? | [OMX-NetworkSF-LFS](https://github.com/linuxfruitsaladai/OMX-NetworkSF-LFS) | Watch live traffic by app and manage Wi-Fi, wired connections and hotspots. |
+| 🔎 Somewhere on this machine | [OMX-Search-and-Apps-LFS](https://github.com/linuxfruitsaladai/OMX-Search-and-Apps-LFS) | Launch apps or ask Perplexica a question from a Spotlight-style search bar. |
+| 🦀 The resident librarian | [OMX-Rustica](https://github.com/linuxfruitsaladai/OMX-Rustica) | A lightweight Rust answer engine that brings citations from SearXNG. |
 | On the desktop | [OMX-Base-theme](https://github.com/linuxfruitsaladai/OMX-Base-theme) | OLED-black Omarchy theme and animated wallpaper |
 | Session locked | [OMX-LockScreen-LFS](https://github.com/linuxfruitsaladai/OMX-LockScreen-LFS) | Animated Wayland lock screen with password, fingerprint, and optional face unlock |
 | Before the login prompt | [OMX-Lukspage](https://github.com/linuxfruitsaladai/OMX-Lukspage) | Pixel-art LUKS unlock screen for the initramfs |
